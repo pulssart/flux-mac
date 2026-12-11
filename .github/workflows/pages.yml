@@ -6,6 +6,7 @@ on:
     paths:
       - 'web/**'
       - '.github/workflows/pages.yml'
+      - '.github/pages-redirect.html'
   workflow_dispatch:
 
 permissions:
@@ -23,6 +24,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Redirect the previous landing URL to Cloudflare
+        run: cp .github/pages-redirect.html web/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
