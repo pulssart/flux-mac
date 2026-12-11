@@ -1,0 +1,45 @@
+/* Approved Flux 04 lettering. One vector silhouette inherits each surface's ink. */
+.flux-wordmark {
+  display: inline-block;
+  width: 2.00865em;
+  height: .82em;
+  flex: none;
+  vertical-align: middle;
+  background-color: currentColor;
+  -webkit-mask: url("assets/brand/flux-wordmark.svg") center / contain no-repeat;
+  mask: url("assets/brand/flux-wordmark.svg") center / contain no-repeat;
+}
+.brand .flux-wordmark { font-size: 32px; }
+.ipad-status .flux-wordmark { font-size: 1.7em; }
+
+/* The header animates the four original vector letters without changing its width. */
+.wordmark-replay {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  padding: 0;
+  background: none;
+  border-radius: 22%;
+}
+.wordmark-replay::after {
+  content: "";
+  position: absolute;
+  width: max(100%, 44px);
+  height: max(100%, 44px);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.wordmark-home { display: flex; }
+.flux-wordmark.flux-wordmark-animated {
+  background: none;
+  -webkit-mask: none;
+  mask: none;
+}
+.flux-wordmark-animated svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.flux-wordmark-letter { transform-box: view-box; }
+@media (forced-colors: active) {
+  .flux-wordmark { background-color: LinkText; }
+  .flux-wordmark-animated { color: LinkText; }
+}

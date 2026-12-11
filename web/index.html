@@ -1,320 +1,322 @@
 <!doctype html>
-<html lang="fr" data-hero="centre" data-title-font="serif">
+<html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <title>Flux — Lecteur RSS pour Mac & iPad</title>
-  <meta name="description" content="Flux réunit RSS, blogs, newsletters et YouTube dans une app native Mac & iPad. Locale, sans compte, sans algorithme. Pensée localement par les modèles d'Apple." />
-  <meta name="theme-color" content="#ffffff" />
-  <link rel="canonical" href="https://pulssart.github.io/flux-mac/" />
-
-  <!-- Favicons -->
-  <link rel="icon" type="image/png" href="assets/flux-icon.png" />
-  <link rel="apple-touch-icon" href="assets/flux-icon.png" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Flux" />
-  <meta property="og:title" content="Flux — Lecteur RSS pour Mac & iPad" />
-  <meta property="og:description" content="Un web lisible, sur votre Mac. RSS, blogs, newsletters et YouTube dans une app native, locale et sans algorithme." />
-  <meta property="og:url" content="https://pulssart.github.io/flux-mac/" />
-  <meta property="og:image" content="https://pulssart.github.io/flux-mac/assets/og.png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:locale" content="fr_FR" />
-  <meta property="og:locale:alternate" content="en_US" />
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Flux — Lecteur RSS pour Mac & iPad" />
-  <meta name="twitter:description" content="Un web lisible, sur votre Mac. RSS, blogs, newsletters et YouTube dans une app native, locale et sans algorithme." />
-  <meta name="twitter:image" content="https://pulssart.github.io/flux-mac/assets/og.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="styles.css" />
-
-  <!-- Données structurées -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Flux",
-    "applicationCategory": "NewsApplication",
-    "operatingSystem": "macOS, iPadOS",
-    "description": "Lecteur RSS natif pour Mac et iPad. Local, sans compte, sans algorithme.",
-    "url": "https://apps.apple.com/fr/app/flux-smart-rss-reader/id6752223666"
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flux — Un monde à lire. À votre rythme.</title>
+<meta name="description" content="Vos articles, podcasts et vidéos, réunis dans un endroit où l’on aime prendre son temps. Découvrez Flux sur iPhone, iPad et Mac.">
+<meta name="theme-color" content="#f6f3eb">
+<link rel="canonical" href="https://pulssart.github.io/flux-mac/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Flux">
+<meta property="og:title" content="Flux — Un monde à lire. À votre rythme.">
+<meta property="og:description" content="Vos articles, podcasts et vidéos. Votre curiosité, à votre rythme. Sur iPhone, iPad et Mac.">
+<meta property="og:image" content="https://pulssart.github.io/flux-mac/assets/storybook/hero-art.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/flux-icon.png"><link rel="apple-touch-icon" href="assets/flux-icon.png">
+<link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/storybook/hero-art.webp" as="image">
+<link rel="stylesheet" href="landing.css?v=20261117-wordmark-04"><link rel="stylesheet" href="discovery.css?v=20261124"><link rel="stylesheet" href="rhythm.css?v=20261124"><link rel="stylesheet" href="intelligence.css"><link rel="stylesheet" href="iphone-showcase.css?v=20261115-trio"><script src="landing.js?v=20261124" defer></script>
+<link rel="stylesheet" href="brand.css?v=20261117-wordmark-bounce">
 </head>
 <body>
-
-  <!-- ============================ TOP BAR ============================ -->
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="Flux">
-        <img src="assets/flux-icon.png" alt="" width="30" height="30" />
-        <span>Flux</span>
-      </a>
-      <nav class="topnav" aria-label="Navigation">
-        <a href="#fonctionnalites" data-i18n="nav_features">Fonctionnalités</a>
-        <a href="#confidentialite" data-i18n="nav_privacy">Confidentialité</a>
-        <a href="#faq" data-i18n="nav_faq">FAQ</a>
-      </nav>
-      <div class="lang-switch" role="group" aria-label="Langue">
-        <button class="lang-btn active" data-lang="fr" type="button">FR</button>
-        <button class="lang-btn" data-lang="en" type="button">EN</button>
-      </div>
-      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/fr/app/flux-smart-rss-reader/id6752223666" target="_blank" rel="noreferrer">
-        <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 16 184.4 16 273.5q0 39.4 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.6zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-        <span data-i18n="nav_download">Télécharger</span>
-      </a>
+<svg xmlns="http://www.w3.org/2000/svg" class="svg-defs" aria-hidden="true"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v11h-7v-7h-4v7H3Z"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v7H8"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></symbol>
+<symbol id="i-note" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V4h6l3 3h8a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Zm0 2h18"/></symbol>
+<symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="4" height="9" rx="2"/><rect x="17" y="12" width="4" height="9" rx="2"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m10 3 2.4 6.6L19 12l-6.6 2.4L10 21l-2.4-6.6L1 12l6.6-2.4Z"/><path d="m19 1 .8 2.2L22 4l-2.2.8L19 7l-.8-2.2L16 4l2.2-.8ZM21 17l.8 2.2L24 20l-2.2.8L21 23l-.8-2.2L18 20l2.2-.8Z"/></symbol>
+<symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v5m10-5v5M3 10h18M7 14h2m3 0h2m3 0h1M7 17h2m3 0h2"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><path d="m9 3-1 3-3-1-2 4 3 2v2l-3 2 2 4 3-1 1 3h6l1-3 3 1 2-4-3-2v-2l3-2-2-4-3 1-1-3Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5C8 2 4 2 1 3v17c3-1 7-1 11 2 4-3 8-3 11-2V3c-3-1-7-1-11 2Zm0 0v17M4 7h4M4 11h4M16 7h4M16 11h4"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M6 18a5 5 0 0 1-1-9 7 7 0 0 1 13-1 5 5 0 0 1 1 10ZM9 13l3-3 3 3m-3-3v7"/></symbol>
+<symbol id="i-import" viewBox="0 0 24 24"><path d="M3 15v6h18v-6M12 3v12m-5-5 5 5 5-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6c0 5-5 8-9 10-4-2-9-5-9-10V6Zm-4 9 3 3 5-5"/></symbol>
+<symbol id="i-signal" viewBox="0 0 24 24"><path stroke-width="3" d="M4 16v5m5-9v9m5-14v14m5-19v19"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 7a15 15 0 0 1 20 0M5 11a10 10 0 0 1 14 0M9 15a5 5 0 0 1 6 0m-4 4h2"/></symbol>
+<symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4"/><rect x="5" y="10" width="12" height="4" rx="1" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+<symbol id="i-intelligence" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="5.8" ry="10"/><ellipse cx="12" cy="12" rx="5.8" ry="10" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="5.8" ry="10" transform="rotate(120 12 12)"/></symbol>
+<symbol id="i-speaker" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5V4Zm5 4a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4Z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-previous" viewBox="0 0 24 24"><path d="M5 5v14m14-14L7 12l12 7Z" fill="currentColor" stroke-width="2.5"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l12 7-12 7Z" fill="currentColor" stroke-width="2.5"/></symbol>
+<symbol id="i-frame" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+</defs></svg>
+<a class="skip-link" href="#content" data-copy="skip">Aller au contenu</a>
+<header class="site-header">
+ <div class="wordmark">
+  <button class="wordmark-replay" type="button" aria-label="Animer le logo Flux" disabled><img class="wordmark-icon" src="assets/flux-storybook-icon.png" width="44" height="44" alt=""></button>
+  <a class="wordmark-home" href="#top" aria-label="Flux, accueil">
+   <span class="flux-wordmark flux-wordmark-animated" aria-hidden="true">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 694" fill="currentColor" fill-rule="evenodd" focusable="false">
+    <path class="flux-wordmark-letter" data-letter="F" style="transform-origin:15.5% 98%" d="M 333 2.658 C 218.640 10.507, 134.448 41.786, 79.039 97.011 C 45.479 130.460, 25.301 168.871, 13.562 221.653 C 6.103 255.193, 3.345 282.433, 2.336 332.500 C 0.879 404.808, 7.262 474.472, 20.615 532 C 45.476 639.109, 92.336 691.336, 163.500 691.247 C 212.404 691.186, 249.581 665.227, 264.820 620.500 C 274.527 592.011, 275.965 560.684, 269.984 508.030 C 266.763 479.675, 267.504 471.859, 273.716 468.647 C 279.080 465.873, 292.979 462.772, 333 455.422 C 386.941 445.514, 408.753 437.996, 428.327 422.565 C 453.435 402.772, 463.989 365.445, 453.871 332.223 C 450.860 322.336, 445.610 313.603, 438.128 306.032 C 414.285 281.908, 381.797 278.468, 292.082 290.571 C 262.440 294.570, 259.096 294.710, 255.861 292.085 C 253.530 290.194, 253.501 289.937, 253.573 271.835 C 253.739 230.300, 261.265 219.345, 299 205.714 C 330.519 194.327, 358.776 189.924, 412.500 188.027 C 457.195 186.448, 471.029 183.365, 490.751 170.585 C 497.345 166.313, 507.370 156.668, 511.803 150.331 C 516.201 144.047, 522.906 129.327, 525.165 121 C 527.125 113.779, 527.471 110.093, 527.467 96.500 C 527.463 81.005, 527.359 80.200, 524.172 71 C 516.247 48.120, 500.323 31.917, 474.784 20.746 C 452.633 11.057, 425.756 5.564, 388 3.010 C 374.708 2.111, 343.848 1.914, 333 2.658"/>
+    <path class="flux-wordmark-letter" data-letter="L" style="transform-origin:36% 98%" d="M 651.500 23.461 C 618.103 28.732, 587.559 50.924, 568.865 83.500 C 545.280 124.598, 499.117 283.058, 481.031 385 C 477.804 403.190, 473.315 433.828, 470.847 454.500 C 467.541 482.207, 467.542 531.715, 470.851 553 C 480.210 613.200, 504.656 652.257, 548 676.255 C 567.724 687.176, 600.175 693.400, 625 691.023 C 680.324 685.728, 724.015 657.741, 740.075 617.311 C 746.648 600.764, 748.284 592.100, 748.347 573.500 C 748.455 541.383, 740.693 523.797, 722.517 514.975 C 714.843 511.251, 706.821 510.017, 690.218 510.008 C 675.379 509.999, 671.712 509.039, 666.223 503.727 C 661.709 499.359, 659.952 492.806, 659.286 477.872 C 657.752 443.483, 666.442 409.149, 710.001 277.500 C 740.308 185.902, 746.027 161.492, 746.084 123.505 C 746.121 98.619, 743.382 82.177, 736.467 65.782 C 722.802 33.379, 690.523 17.301, 651.500 23.461"/>
+    <path class="flux-wordmark-letter" data-letter="U" style="transform-origin:58% 98%" d="M 1107 203.057 C 1062.599 209.620, 1033.135 244.726, 1028.110 297.053 C 1026.485 313.972, 1026.738 328.548, 1029.145 356.547 C 1032.281 393.033, 1032.277 425.557, 1029.134 441.257 C 1022.749 473.156, 1002.482 492.888, 976 492.991 C 947.218 493.102, 930.825 473.203, 925.798 432.052 C 923.201 410.800, 924.459 373.286, 929.018 336 C 933.666 297.982, 933.652 279.902, 928.962 264.500 C 919.835 234.528, 893.043 213.856, 858.378 210.042 C 823.082 206.158, 785.660 227.172, 768.237 260.660 C 758.279 279.802, 750.183 313.659, 744.895 358.281 C 742.254 380.574, 741.211 429.169, 742.920 450.348 C 746.720 497.438, 759.714 546.628, 776.527 577.575 C 805.337 630.604, 857.197 668.742, 916.500 680.511 C 975.873 692.295, 1046.282 680.805, 1095.247 651.342 C 1151.578 617.447, 1192.172 560.055, 1210.425 488.500 C 1229.136 415.148, 1219.011 296.494, 1189.573 244.150 C 1172.344 213.515, 1141.177 198.005, 1107 203.057"/>
+    <path class="flux-wordmark-letter" data-letter="X" style="transform-origin:85% 98%" d="M 1592.500 179.639 C 1582.765 181.192, 1568.403 185.659, 1560.772 189.508 C 1531.243 204.399, 1514.213 222.018, 1469 284.450 C 1464.325 290.905, 1459.775 296.577, 1458.888 297.055 C 1456.559 298.309, 1455.079 296.358, 1439.928 272.064 C 1410.586 225.016, 1396.731 209.784, 1372.477 197.908 C 1350.438 187.116, 1326.567 184.693, 1302.765 190.829 C 1256.871 202.662, 1228 234.236, 1228 272.595 C 1228 299.452, 1236.762 318.703, 1264.595 353 C 1278.261 369.840, 1279.573 371.381, 1302.250 397.219 C 1315.666 412.505, 1323 421.632, 1323 423.041 C 1323 424.560, 1315.192 432.983, 1297.213 450.860 C 1267.983 479.923, 1247.726 502.201, 1231.931 522.654 C 1213.616 546.370, 1203.448 564.939, 1198.340 584 C 1195.809 593.446, 1196.033 612.964, 1198.790 623.136 C 1205.862 649.229, 1226.535 671.853, 1251.588 680.918 C 1280.180 691.264, 1310.428 687.232, 1337.733 669.434 C 1361.627 653.859, 1386.467 627.084, 1430.446 569.500 C 1438.966 558.344, 1442.012 555, 1443.655 555 C 1444.359 555, 1446.657 557.587, 1448.761 560.750 C 1450.866 563.913, 1455.909 571.225, 1459.970 577 C 1464.030 582.775, 1470.037 591.325, 1473.318 596 C 1495.522 627.635, 1522.844 657.852, 1538 667.535 C 1548.800 674.435, 1560.437 679.654, 1570.623 682.167 C 1581.041 684.737, 1603.440 685.203, 1613.500 683.060 C 1649.472 675.395, 1674.654 651.854, 1684.164 617 C 1687.661 604.182, 1687.451 579.022, 1683.751 567.500 C 1673.867 536.723, 1651.183 506.130, 1603.026 458.630 C 1588.922 444.718, 1577.382 432.525, 1576.835 430.956 C 1576.129 428.931, 1576.224 427.480, 1577.178 425.735 C 1577.905 424.407, 1592.900 409.358, 1610.500 392.294 C 1650.091 353.908, 1661.428 342.250, 1671.567 329.500 C 1699.474 294.403, 1705.096 261.080, 1688.834 227.160 C 1684.414 217.942, 1682.825 215.771, 1674.188 207.156 C 1661.090 194.092, 1648.116 186.806, 1629.303 181.948 C 1621.597 179.959, 1599.274 178.558, 1592.500 179.639"/>
+    </svg>
+   </span>
+  </a>
+ </div>
+ <nav aria-label="Navigation principale">
+  <a href="#decouvrir" data-copy="navDiscover">Découvrir</a>
+  <a href="#rythme" data-copy="navRhythm">À votre rythme</a>
+  <a href="#intelligence" data-copy="navIntelligence">IA locale</a>
+  <a href="#appareils" data-copy="navDevices">Vos appareils</a>
+ </nav>
+ <div class="header-actions"><div class="languages" role="group" aria-label="Langue"><button type="button" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div><a class="button header-download" href="https://apps.apple.com/app/id6752223666" data-copy="download">Télécharger</a></div>
+</header>
+<main id="content">
+ <section class="hero" id="top" aria-labelledby="hero-title">
+  <img class="hero-art" src="assets/storybook/hero-art.webp" width="1536" height="1024" alt="" fetchpriority="high">
+  <div class="hero-copy">
+   <h1 id="hero-title"><span data-copy="heroTitle">Un monde à lire.</span><em data-copy="heroAccent">À votre rythme.</em></h1>
+   <p class="hero-description" data-copy="heroDescription">Vos articles, podcasts et vidéos, réunis dans un endroit<br class="desktop-break"> où l’on aime prendre son temps.</p>
+   <a class="button hero-download" href="https://apps.apple.com/app/id6752223666"><svg class="apple-icon" viewBox="0 0 24 26" aria-hidden="true"><path fill="currentColor" d="M18.9 13.7c0-3 2.5-4.4 2.6-4.5-1.4-2-3.6-2.3-4.3-2.3-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1-2.1 0-4 1.2-5.1 3-2.2 3.8-.6 9.3 1.5 12.4 1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1s2.5 1 4.2 1c1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.6-1.3-3.6-5.2ZM15.7 4.9c.9-1.1 1.6-2.6 1.4-4.1-1.3.1-2.9.9-3.8 2-.8.9-1.6 2.4-1.4 3.9 1.5.1 2.9-.8 3.8-1.8Z"/></svg><span data-copy="downloadFlux">Télécharger Flux</span></a>
+   <p class="availability" data-copy="availability">Sur iPhone, iPad et Mac</p>
+  </div>
+  <a class="scroll-cue" href="#decouvrir"><span data-copy="scroll">Suivez votre curiosité</span><svg class="icon " aria-hidden="true"><use href="#i-down"/></svg></a>
+ </section>
+ <section class="film-section" id="film" aria-label="Le film Flux">
+  <div class="wrap">
+   <figure class="film-figure">
+    <div class="film-stage">
+     <video id="flux-film" controls playsinline preload="none" poster="assets/film/flux-film-poster.jpg" width="1920" height="1080" aria-label="Le film Flux">
+      <source src="assets/film/flux-film-en.mp4?v=runway-v2" type="video/mp4">
+      <track kind="subtitles" src="assets/film/flux-film-fr.vtt?v=runway-v2" srclang="fr" label="Français" default>
+      <track kind="subtitles" src="assets/film/flux-film-en.vtt?v=runway-v2" srclang="en" label="English">
+      <a href="assets/film/flux-film-en.mp4?v=runway-v2" data-copy="filmOpen">Ouvrir le film</a>
+     </video>
+     <button type="button" class="film-play" aria-controls="flux-film" aria-label="Lancer le film" hidden><span class="film-play-symbol"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></button>
     </div>
-  </header>
-
-  <main id="top">
-
-    <!-- ============================ HERO (Centré) ============================ -->
-    <section class="hero container" data-reveal>
-      <div class="hero-variant v-centre">
-        <div class="hero-head">
-          <span class="hero-eyebrow-pill"><i class="dot"></i><span data-i18n="hero_pill_a">Lecteur RSS pour</span> <b data-i18n="hero_pill_b">Mac & iPad</b></span>
-          <h1 data-i18n="hero_title">Le calme retrouvé dans tout ce que vous lisez.</h1>
-          <p class="lead" data-i18n="hero_lead">Flux réunit vos sources RSS, blogs, newsletters et chaînes YouTube dans une seule app native.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://apps.apple.com/fr/app/flux-smart-rss-reader/id6752223666" target="_blank" rel="noreferrer">
-              <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 16 184.4 16 273.5q0 39.4 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.6zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-              <span data-i18n="cta_download">Télécharger sur le Mac App Store</span>
-            </a>
-            <a class="btn btn-ghost" href="#fonctionnalites" data-i18n="cta_discover">Découvrir l'app</a>
-          </div>
-          <div class="hero-note">
-            <span data-i18n="hero_n1">Conçu pour macOS & iPadOS</span><i class="sep"></i>
-            <span data-i18n="hero_n2">Synchronisé par iCloud</span><i class="sep"></i>
-            <span data-i18n="hero_n3">100 % local</span>
-          </div>
-        </div>
-        <div class="hero-stage">
-          <img class="app-frame" src="assets/shot-wall.png" alt="Flux — Mur de flux sur macOS" fetchpriority="high" width="1760" height="1197" />
-        </div>
-      </div>
-
-      <!-- Réassurance -->
-      <div class="assurance" data-reveal>
-        <div class="assurance-inner">
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="as_1">Aucun compte requis</span></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></svg><span data-i18n="as_2">Vos données restent sur l'appareil</span></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.5A4.5 4.5 0 0 1 17 16H7Z"/></svg><span data-i18n="as_3">Sync Mac ↔ iPad via iCloud</span></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M5 12H2M22 12h-3M6 6l-1.5-1.5M19.5 19.5 18 18M18 6l1.5-1.5M4.5 19.5 6 18"/><circle cx="12" cy="12" r="3.5"/></svg><span data-i18n="as_4">Pensé localement par les modèles d'Apple</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ MUR DE FLUX ============================ -->
-    <section class="section" id="fonctionnalites">
-      <div class="container split">
-        <div class="copy-col" data-reveal>
-          <p class="eyebrow" data-i18n="wall_eyebrow">Toutes vos sources</p>
-          <h2 data-i18n="wall_title">Un mur de flux, pas une timeline.</h2>
-          <p class="lead" data-i18n="wall_lead">Ajoutez un site, un flux ou une chaîne. Flux range tout dans un espace lisible.</p>
-          <div class="feature-list">
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="wall_f1b">Détection automatique des flux</b> <span data-i18n="wall_f1">quand un site la permet, en un collage d'URL.</span></p></div>
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="wall_f2b">Dossiers, favoris, à lire plus tard</b> <span data-i18n="wall_f2">sans empiler des vues qui ne servent à rien.</span></p></div>
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="wall_f3b">Une vraie hiérarchie visuelle,</b> <span data-i18n="wall_f3">pas une soupe de cartes identiques.</span></p></div>
-          </div>
-        </div>
-        <div class="visual-col" data-reveal>
-          <img class="shot bleed-right" src="assets/shot-wall.png" alt="Flux — Mur de flux" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ AUJOURD'HUI (IA) ============================ -->
-    <section class="section tint-blue">
-      <div class="container split reverse">
-        <div class="copy-col" data-reveal>
-          <span class="tag-ai"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 4.7L18.5 8.5 13.8 10.3 12 15l-1.8-4.7L5.5 8.5l4.7-1.8L12 2zM19 14l.9 2.3 2.3.9-2.3.9L19 20.4l-.9-2.3-2.3-.9 2.3-.9L19 14z"/></svg><span data-i18n="today_tag">Apple Intelligence · sur l'appareil</span></span>
-          <p class="eyebrow is-ai" data-i18n="today_eyebrow">Aujourd'hui</p>
-          <h2 data-i18n="today_title">Votre journée, mise au clair.</h2>
-          <p class="lead" data-i18n="today_lead">Chaque matin, Flux compose une vue d'ensemble de vos sources. La mise en forme est assurée localement par les modèles d'Apple.</p>
-          <div class="feature-list">
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="today_f1b">Le bruit filtré,</b> <span data-i18n="today_f1">les doublons et la publicité écartés avant lecture.</span></p></div>
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="today_f2b">Une lecture orchestrée,</b> <span data-i18n="today_f2">ordonnée par sujet plutôt que par horodatage.</span></p></div>
-          </div>
-        </div>
-        <div class="visual-col" data-reveal>
-          <img class="shot bleed-left" src="assets/shot-today.png" alt="Flux — vue Aujourd'hui" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ SIGNAUX ============================ -->
-    <section class="section">
-      <div class="container split">
-        <div class="copy-col" data-reveal>
-          <p class="eyebrow" data-i18n="signaux_eyebrow">Signaux</p>
-          <h2 data-i18n="signaux_title">Ce que le monde anticipe, d'un coup d'œil.</h2>
-          <p class="lead" data-i18n="signaux_lead">Au-delà de vos flux, Signaux agrège les marchés prédictifs — politique, tech, finance, culture, sport.</p>
-          <div class="feature-list">
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="signaux_f1b">Tendances en direct,</b> <span data-i18n="signaux_f1">regroupées par thème et mises à jour en continu.</span></p></div>
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="signaux_f2b">À la une,</b> <span data-i18n="signaux_f2">les événements les plus suivis du moment.</span></p></div>
-          </div>
-        </div>
-        <div class="visual-col" data-reveal>
-          <img class="shot bleed-right" src="assets/shot-signaux.png" alt="Flux — Signaux" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ LECTURE IMMERSIVE ============================ -->
-    <section class="section tint">
-      <div class="container split reverse">
-        <div class="copy-col" data-reveal>
-          <p class="eyebrow" data-i18n="read_eyebrow">Lecture</p>
-          <h2 data-i18n="read_title">Quand vous lisez, l'interface s'efface.</h2>
-          <p class="lead" data-i18n="read_lead">Vue immersive, contexte de l'article à portée, rythme posé. Le texte reste au centre.</p>
-          <div class="feature-list">
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="read_f1b">Vue immersive</b> <span data-i18n="read_f1">pour les articles, sans distraction autour.</span></p></div>
-            <div class="row"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><p><b data-i18n="read_f2b">Contexte à portée :</b> <span data-i18n="read_f2">personnes, entreprises et tags cités dans l'article.</span></p></div>
-          </div>
-        </div>
-        <div class="visual-col" data-reveal>
-          <img class="shot bleed-left" src="assets/shot-immersive.png" alt="Flux — lecture immersive" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ NEWSLETTER (bande) ============================ -->
-    <section class="section">
-      <div class="container">
-        <div class="band-newsletter" data-reveal>
-          <div class="copy-col">
-            <p class="eyebrow" data-i18n="nl_eyebrow">Newsletter</p>
-            <h2 data-i18n="nl_title">Rattraper sans rouvrir vingt onglets.</h2>
-            <p class="lead" data-i18n="nl_lead">Flux assemble une synthèse à partir de vos propres sources, mise en page comme une vraie newsletter.</p>
-          </div>
-          <div class="visual-col">
-            <img class="shot" src="assets/shot-newsletter.png" alt="Flux — Newsletter" loading="lazy" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ AU QUOTIDIEN (mini grid) ============================ -->
-    <section class="section tint">
-      <div class="container">
-        <div class="section-head center" data-reveal>
-          <p class="eyebrow" data-i18n="native_eyebrow">Au quotidien</p>
-          <h2 data-i18n="native_title">Une app qui se comporte comme un outil, pas comme une vitrine.</h2>
-          <p class="lead" data-i18n="native_lead">Native sur Mac et iPad, pensée pour durer et pour rester discrète.</p>
-        </div>
-        <div class="mini-grid" data-reveal>
-          <div class="mini">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
-            <h3 data-i18n="m1_t">100 % natif</h3>
-            <p data-i18n="m1_p">Construite avec SwiftUI pour macOS et iPadOS. Rapide, sobre, à sa place sur le système.</p>
-          </div>
-          <div class="mini">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4 4 0 0 1 0-8 5 5 0 0 1 9.6-1.5A4.5 4.5 0 0 1 17 18H7Z"/></svg></span>
-            <h3 data-i18n="m2_t">iCloud privé</h3>
-            <p data-i18n="m2_p">Flux, dossiers et articles lus se synchronisent entre vos appareils via votre iCloud.</p>
-          </div>
-          <div class="mini">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span>
-            <h3 data-i18n="m3_t">Local d'abord</h3>
-            <p data-i18n="m3_p">Pas de compte, pas de serveur. Vos lectures vivent sur votre appareil.</p>
-          </div>
-          <div class="mini">
-            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z"/></svg></span>
-            <h3 data-i18n="m4_t">Sans pistage</h3>
-            <p data-i18n="m4_p">Aucune régie publicitaire, aucun profilage. Vous lisez, c'est tout.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ CONFIDENTIALITÉ ============================ -->
-    <section class="section" id="confidentialite">
-      <div class="container split">
-        <div class="copy-col" data-reveal>
-          <p class="eyebrow" data-i18n="privacy_eyebrow">Local d'abord</p>
-          <h2 data-i18n="privacy_title">Vos lectures restent chez vous.</h2>
-          <p class="lead" data-i18n="privacy_lead">Pas de compte à créer, pas de profil à nourrir. Vos sources et vos articles vivent sur votre appareil et se synchronisent uniquement via votre iCloud privé.</p>
-          <div class="cta-row" style="margin-top:8px">
-            <a class="btn btn-ghost" href="privacy-policy.html" data-i18n="privacy_link">Lire la politique de confidentialité</a>
-          </div>
-        </div>
-        <div class="visual-col" data-reveal>
-          <img class="shot bleed-right" src="assets/shot-library.png" alt="Flux — confidentialité et synchronisation iCloud" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ FAQ ============================ -->
-    <section class="section tint" id="faq">
-      <div class="container">
-        <div class="section-head center" data-reveal>
-          <p class="eyebrow" data-i18n="faq_eyebrow">Questions fréquentes</p>
-          <h2 data-i18n="faq_title">Ce qu'on nous demande le plus souvent.</h2>
-        </div>
-        <div class="faq" data-reveal>
-          <details open>
-            <summary><span data-i18n="faq_1_q">Sur quels appareils fonctionne Flux ?</span><i class="plus"></i></summary>
-            <p class="answer" data-i18n="faq_1_a">Flux est une app native pour Mac et iPad. Vos flux se synchronisent via iCloud.</p>
-          </details>
-          <details>
-            <summary><span data-i18n="faq_2_q">Que vient faire l'intelligence d'Apple ici ?</span><i class="plus"></i></summary>
-            <p class="answer" data-i18n="faq_2_a">Flux s'appuie sur les modèles d'Apple, exécutés localement.</p>
-          </details>
-          <details>
-            <summary><span data-i18n="faq_3_q">Mes données quittent-elles mon appareil ?</span><i class="plus"></i></summary>
-            <p class="answer" data-i18n="faq_3_a">Non. Flux ne demande pas de compte.</p>
-          </details>
-          <details>
-            <summary><span data-i18n="faq_4_q">Quels formats de sources sont pris en charge ?</span><i class="plus"></i></summary>
-            <p class="answer" data-i18n="faq_4_a">RSS, Atom, blogs, newsletters et chaînes YouTube.</p>
-          </details>
-          <details>
-            <summary><span data-i18n="faq_5_q">Flux est-il gratuit ?</span><i class="plus"></i></summary>
-            <p class="answer" data-i18n="faq_5_a">Flux se télécharge sur le Mac App Store.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ CTA FINAL ============================ -->
-    <section class="section closing">
-      <div class="container inner" data-reveal>
-        <p class="eyebrow" style="justify-content:center" data-i18n="closing_eyebrow">Commencer</p>
-        <h2 data-i18n="closing_title">Reprenez le fil, à votre rythme.</h2>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://apps.apple.com/fr/app/flux-smart-rss-reader/id6752223666" target="_blank" rel="noreferrer">
-            <svg class="apple" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141 16 184.4 16 273.5q0 39.4 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.6zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            <span data-i18n="cta_download">Télécharger sur le Mac App Store</span>
-          </a>
-        </div>
-        <div class="hero-note"><span data-i18n="closing_n">Sur le Mac App Store · Mac & iPad · 100 % local</span></div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============================ FOOTER ============================ -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-inner">
-        <a class="brand" href="#top"><img src="assets/flux-icon.png" alt="" width="24" height="24" style="width:24px;height:24px;border-radius:6px" /><span data-i18n="footer_tagline">Un web lisible, sur votre Mac.</span></a>
-        <div class="footer-links">
-          <a href="#fonctionnalites" data-i18n="footer_features">Fonctionnalités</a>
-          <a href="#confidentialite" data-i18n="footer_privacy">Confidentialité</a>
-          <a href="#faq" data-i18n="footer_faq">FAQ</a>
-          <a href="https://apps.apple.com/fr/app/flux-smart-rss-reader/id6752223666" target="_blank" rel="noreferrer" data-i18n="footer_appstore">Mac App Store</a>
-        </div>
-      </div>
-      <p class="footer-meta" data-i18n="footer_copy">© 2026 Flux. Conçu pour macOS & iPadOS.</p>
+   </figure>
+   <p class="film-error" role="status" hidden><span data-copy="filmError">La vidéo n’a pas pu démarrer.</span> <a href="assets/film/flux-film-en.mp4?v=runway-v2" data-copy="filmOpen">Ouvrir le film</a></p>
+  </div>
+ </section>
+ <section class="discovery paper-section" id="decouvrir" aria-labelledby="discovery-title">
+  <div class="wrap">
+   <div class="section-heading">
+    <div><p class="chapter" data-copy="chapter1">01 · LA DÉCOUVERTE</p><h2 id="discovery-title"><span data-copy="sourcesTitle1">Les sujets qui vous attirent.</span><em data-copy="sourcesTitle2">Les sources que vous aimez.</em></h2></div>
+    <p class="section-intro" data-copy="sourcesIntro">Vos sites, blogs, chaînes YouTube et podcasts se retrouvent dans Flux. Vous choisissez ce qui mérite votre attention.</p>
+   </div>
+   <div class="source-filters" role="tablist" aria-label="Explorer les modes de Flux">
+    <button type="button" id="preview-tab-wall" data-preview-view="wall" role="tab" aria-selected="true" aria-controls="preview-panel-wall" data-copy="wall">Mur de flux</button>
+    <button type="button" id="preview-tab-today" data-preview-view="today" role="tab" aria-selected="false" aria-controls="preview-panel-today" tabindex="-1" data-copy="today">Aujourd’hui</button>
+    <button type="button" id="preview-tab-list" data-preview-view="list" role="tab" aria-selected="false" aria-controls="preview-panel-list" tabindex="-1" data-copy="listMode">Mode liste</button>
+    <button type="button" id="preview-tab-podcasts" data-preview-view="podcasts" role="tab" aria-selected="false" aria-controls="preview-panel-podcasts" tabindex="-1" data-copy="podcasts">Podcasts</button>
+   </div>
+   <figure class="source-preview" id="source-preview">
+    <div class="discovery-panel" id="preview-panel-wall" role="tabpanel" aria-labelledby="preview-tab-wall" tabindex="0">
+    <div class="app-window mac-window" aria-hidden="true" data-wall="sources"><div class="app-sidebar"><div class="window-dots"><i></i><i></i><i></i></div><div class="app-brand"><span class="flux-wordmark" aria-hidden="true"></span> <div><svg class="icon " aria-hidden="true"><use href="#i-sidebar"/></svg><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg></div></div><div class="sidebar-main"><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-sparkles"/></svg><span data-copy="today">Aujourd’hui</span></div><div class="sidebar-row current"><svg class="icon " aria-hidden="true"><use href="#i-grid"/></svg><span data-copy="wall">Mur de flux</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="saved">À lire plus tard</span><small>4</small></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg><span data-copy="podcasts">Podcasts</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-note"/></svg><span data-copy="notes">Notes</span></div></div><div class="sidebar-label" data-copy="folders">Dossiers</div><div class="sidebar-row folder-row" data-folder="nature"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="nature">Nature</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="design"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="design">Design</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="culture"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="culture">Culture</span><i class="unread-dot"></i></div><div class="sidebar-label" data-copy="mySources">Mes sources</div><div class="sidebar-row"><span class="publisher-dot coral"></span>Le Goût du monde</div><div class="sidebar-row"><span class="publisher-dot teal"></span>Carnet de curiosités</div><div class="sidebar-row"><span class="publisher-dot ochre"></span>Les Petites Échappées</div><div class="sidebar-foot"><svg class="icon " aria-hidden="true"><use href="#i-headphones"/></svg><span data-copy="readYourWay">Un moment pour soi</span></div></div><div class="app-main"><div class="app-feature"><img src="assets/storybook/discovery.webp" alt="" width="1600" height="893" loading="lazy" data-story-image><div class="app-top-tools"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg></span><span data-copy="markRead">Tout marquer comme lu</span></div><div class="app-story"><div><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><span data-story-source data-copy="demoSource">Carnet de curiosités · 5 min de lecture</span></div><strong data-story-title data-copy="storyNature">Ce que la nature nous apprend encore</strong><p data-story-description data-copy="demoSummary">Il suffit parfois de ralentir un peu pour voir le monde autrement.</p></div></div><div class="app-cards"><div class="app-card"><div class="editorial-art mountain"></div><div class="app-card-caption"><strong data-copy="cardMountains">Les montagnes ont encore tant à nous apprendre</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art forest"></div><div class="app-card-caption"><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div><div class="app-card"><div class="editorial-art studio"></div><div class="app-card-caption"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art coast"></div><div class="app-card-caption"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div></div></div></div>
     </div>
-  </footer>
-
-  <script src="app.js"></script>
+    <div class="discovery-panel" id="preview-panel-today" role="tabpanel" aria-labelledby="preview-tab-today" tabindex="0" hidden>
+     <div class="app-window journal-window" aria-hidden="true">
+      <div data-preview-sidebar="today"></div>
+      <div class="journal-edition">
+       <div class="edition-dateline"><strong data-copy="journalDate">15 novembre 2026</strong><div><span data-copy="all">Tout</span><span data-copy="nature">Nature</span><span data-copy="design">Design</span><span data-copy="culture">Culture</span></div></div>
+       <div class="edition-lead">
+         <img src="assets/storybook/discovery.webp" width="1600" height="894" alt="" loading="lazy">
+         <div class="edition-text"><small data-copy="mobileHeadlines">À la une</small><strong data-copy="listStoryTitle">Les montagnes ont encore tant à nous apprendre.</strong><time datetime="PT12M"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> 12 min</time><p data-copy="mobileTodayExcerpt">Une promenade, quelques détours et de nouvelles façons de regarder.</p><div class="edition-byline"><span>Carnet de curiosités</span><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><b>···</b></div></div>
+        </div>
+       <div class="edition-stories"><div><div class="editorial-art forest"></div><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><small>Carnet de curiosités</small></div><div><div class="editorial-art studio"></div><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><small>Carnet de curiosités</small></div><div><div class="editorial-art coast"></div><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><small>Carnet de curiosités</small></div></div>
+      </div>
+     </div>
+    </div>
+    <div class="discovery-panel" id="preview-panel-list" role="tabpanel" aria-labelledby="preview-tab-list" tabindex="0" hidden>
+     <div class="app-window list-window" aria-hidden="true">
+      <div data-preview-sidebar="wall"></div>
+      <div class="list-layout">
+       <div class="article-list-preview"><div class="list-preview-toolbar"><span data-copy="all">Tout</span><span data-copy="markRead">Tout marquer comme lu</span></div>
+        <div class="list-preview-row"><div class="list-preview-meta"><span>Le Goût du monde</span><span data-copy="demoShortDate">15 nov.</span></div><div class="editorial-art forest list-preview-thumb"></div><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><p data-copy="listExcerpt">Des histoires, des idées et un autre regard sur le monde qui nous entoure.</p></div>
+        <div class="list-preview-row selected"><div class="list-preview-meta"><span>Carnet de curiosités</span><span data-copy="demoShortDate">15 nov.</span></div><div class="editorial-art mountain list-preview-thumb"></div><strong data-copy="listStoryTitle">Les montagnes ont encore tant à nous apprendre.</strong><p data-copy="listExcerpt">Des histoires, des idées et un autre regard sur le monde qui nous entoure.</p></div>
+        <div class="list-preview-row"><div class="list-preview-meta"><span>Les Petites Échappées</span><span data-copy="demoShortDate">15 nov.</span></div><div class="editorial-art studio list-preview-thumb"></div><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><p data-copy="listExcerpt">Des histoires, des idées et un autre regard sur le monde qui nous entoure.</p></div>
+        <div class="list-preview-row"><div class="list-preview-meta"><span>Le Goût du monde</span><span data-copy="demoShortDate">15 nov.</span></div><div class="editorial-art coast list-preview-thumb"></div><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><p data-copy="listExcerpt">Des histoires, des idées et un autre regard sur le monde qui nous entoure.</p></div>
+        <div class="list-preview-row"><div class="list-preview-meta"><span>Carnet de curiosités</span><span data-copy="demoShortDate">15 nov.</span></div><div class="editorial-art forest list-preview-thumb"></div><strong data-copy="listForestTitle">À l’écoute de la vie des forêts.</strong><p data-copy="listExcerpt">Des histoires, des idées et un autre regard sur le monde qui nous entoure.</p></div>
+       </div>
+       <div class="reader-preview"><h3 data-copy="listStoryTitle">Les montagnes ont encore tant à nous apprendre.</h3><div class="reader-meta"><span>Carnet de curiosités</span><span data-copy="journalDate">15 novembre 2026</span></div><div class="editorial-art mountain reader-image"></div><div class="reader-switch"><span data-copy="readerSummary">Résumé</span><span class="selected" data-copy="readerReading">Lecture</span></div><div class="reader-body"><p data-copy="readerParagraph1">Au matin, les sommets sortent doucement de la brume. Le paysage semble immobile. Pourtant, tout y raconte une histoire : la courbe d’une vallée, la couleur d’une roche, le chemin que l’eau a choisi.</p><h4 data-copy="readerSubtitle">Apprendre à regarder.</h4><p data-copy="readerParagraph2">Il suffit parfois de s’arrêter. De suivre une ligne d’horizon, d’écouter le vent, de laisser une question en appeler une autre. La curiosité commence souvent comme ça.</p></div></div>
+      </div>
+     </div>
+    </div>
+    <div class="discovery-panel" id="preview-panel-podcasts" role="tabpanel" aria-labelledby="preview-tab-podcasts" tabindex="0" hidden>
+     <div class="app-window podcast-window" aria-hidden="true"><div data-preview-sidebar="podcasts"></div><div class="podcast-library-preview">
+      <div class="podcast-library-heading"><h3 data-copy="podcasts">Podcasts</h3><span class="podcast-add"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span data-copy="podcastAdd">Ajouter un podcast</span></span></div>
+      <h4 data-copy="latestEpisodes">Derniers épisodes</h4>
+      <div class="episode-feature"><div class="editorial-art mountain"></div><div><small data-copy="podcastMountains">À ciel ouvert</small><strong data-copy="journalFeatured">Écouter le silence des paysages.</strong><span class="episode-listen"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span data-copy="episodeListen">Écouter</span></span></div></div>
+      <div class="episode-recent"><div class="episode-row"><div class="editorial-art studio"></div><div><small data-copy="podcastStudio">L’atelier des idées</small><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong></div><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><div class="episode-row"><div class="editorial-art coast"></div><div><small data-copy="podcastCoast">Le goût du monde</small><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong></div><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><div class="episode-row"><div class="editorial-art forest"></div><div><small data-copy="podcastForest">Les chemins de traverse</small><strong data-copy="listForestTitle">À l’écoute de la vie des forêts.</strong></div><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div></div>
+      <h4 data-copy="resumeEpisodes">Reprendre l’écoute</h4>
+      <div class="resume-grid"><div class="resume-poster"><div class="editorial-art studio"></div><div><small data-copy="podcastStudio">L’atelier des idées</small><div class="resume-title"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><progress value="55" max="100"></progress><small>12 min <span data-copy="remaining">restantes</span></small></div></div><div class="resume-poster"><div class="editorial-art forest"></div><div><small data-copy="podcastForest">Les chemins de traverse</small><div class="resume-title"><strong data-copy="listForestTitle">À l’écoute de la vie des forêts.</strong><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><progress value="28" max="100"></progress><small>21 min <span data-copy="remaining">restantes</span></small></div></div><div class="resume-poster"><div class="editorial-art coast"></div><div><small data-copy="podcastCoast">Le goût du monde</small><div class="resume-title"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><progress value="67" max="100"></progress><small>9 min <span data-copy="remaining">restantes</span></small></div></div><div class="resume-poster"><div class="editorial-art mountain"></div><div><small data-copy="podcastMountains">À ciel ouvert</small><div class="resume-title"><strong data-copy="journalFeatured">Écouter le silence des paysages.</strong><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></div><progress value="38" max="100"></progress><small>18 min <span data-copy="remaining">restantes</span></small></div></div></div>
+     </div></div>
+    </div>
+    <figcaption><span class="preview-status" aria-live="polite" data-copy="wallPreview">Un mur d’images pour suivre vos envies.</span><span data-copy="previewNote">Aperçu de Flux · contenus illustrés</span></figcaption>
+   </figure>
+   <div class="source-benefits">
+    <article><span class="benefit-number">01</span><h3 data-copy="benefit1">Vos sources, vos choix.</h3><p data-copy="benefit1Text">Ajoutez les sites, blogs, chaînes YouTube et podcasts que vous aimez suivre.</p></article>
+    <article><span class="benefit-number">02</span><h3 data-copy="benefit2">Un mur pour explorer.</h3><p data-copy="benefit2Text">Parcourez les nouveautés dans un mur visuel qui donne envie de s’arrêter.</p></article>
+    <article><span class="benefit-number">03</span><h3 data-copy="benefit3">Une place pour plus tard.</h3><p data-copy="benefit3Text">Gardez les articles qui vous intéressent. Retrouvez-les quand le moment est bon.</p></article>
+   </div>
+  </div>
+ </section>
+ <section class="rhythm paper-section" id="rythme" aria-labelledby="rhythm-title">
+  <div class="wrap rhythm-grid">
+   <div class="rhythm-copy">
+    <p class="chapter" data-copy="chapter2">02 · À VOTRE RYTHME</p>
+    <h2 id="rhythm-title"><span data-copy="rhythmTitle1">À lire, à écouter.</span><em data-copy="rhythmTitle2">À savourer.</em></h2>
+    <p class="lead" data-copy="rhythmIntro">Parcourez votre une, prenez le temps d’un article ou écoutez l’essentiel du jour. À chaque moment, sa façon de découvrir.</p>
+    <div class="rhythm-tabs" role="tablist" aria-label="Explorer les fonctions iPhone" aria-orientation="vertical">
+     <button class="rhythm-tab" type="button" role="tab" id="rhythm-tab-today" aria-controls="rhythm-panel-today" aria-selected="true" aria-labelledby="rhythm-short-today rhythm-label-today" aria-describedby="rhythm-description-today" tabindex="0" data-rhythm="today">
+      <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span class="rhythm-tab-copy"><span class="rhythm-tab-title" id="rhythm-label-today" data-copy="momentTodayTitle">Votre journée, à la une.</span><span class="rhythm-tab-description" id="rhythm-description-today" data-copy="momentTodayText">Ouvrez vos dossiers depuis Sources, recherchez un article ou parcourez la sélection du jour.</span></span><span class="rhythm-tab-short" id="rhythm-short-today" data-copy="today">Aujourd’hui</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+     </button>
+     <button class="rhythm-tab" type="button" role="tab" id="rhythm-tab-summary" aria-controls="rhythm-panel-summary" aria-selected="false" aria-labelledby="rhythm-short-summary rhythm-label-summary" aria-describedby="rhythm-description-summary" tabindex="-1" data-rhythm="summary">
+      <svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg><span class="rhythm-tab-copy"><span class="rhythm-tab-title" id="rhythm-label-summary" data-copy="momentSummaryTitle">L’essentiel, en quelques lignes.</span><span class="rhythm-tab-description" id="rhythm-description-summary" data-copy="momentSummaryText">Apple Intelligence résume votre article directement sur votre iPhone, pour en saisir les idées principales.</span></span><span class="rhythm-tab-short" id="rhythm-short-summary" data-copy="readerSummary">Résumé</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+     </button>
+     <button class="rhythm-tab" type="button" role="tab" id="rhythm-tab-audio" aria-controls="rhythm-panel-audio" aria-selected="false" aria-labelledby="rhythm-short-audio rhythm-label-audio" aria-describedby="rhythm-description-audio" tabindex="-1" data-rhythm="audio">
+      <svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg><span class="rhythm-tab-copy"><span class="rhythm-tab-title" id="rhythm-label-audio" data-copy="momentAudioTitle">Votre journée, à écouter.</span><span class="rhythm-tab-description" id="rhythm-description-audio" data-copy="momentAudioText">L’essentiel du jour est synthétisé sur votre iPhone, puis raconté par la voix que vous avez choisie.</span></span><span class="rhythm-tab-short" id="rhythm-short-audio" data-copy="momentAudioTab">À écouter</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+     </button>
+    </div>
+    <p class="rhythm-mobile-description" aria-live="polite"></p>
+    <p class="feature-note" data-copy="aiNote">Résumés sur les appareils compatibles avec Apple Intelligence. Voix Apple ou OpenAI, selon vos réglages.</p>
+   </div>
+   <figure class="rhythm-phone">
+    <div class="rhythm-stage">
+     <div class="rhythm-panel" id="rhythm-panel-today" role="tabpanel" aria-labelledby="rhythm-tab-today" aria-describedby="rhythm-description-today" tabindex="0" >
+      <div class="phone-shell" aria-hidden="true" data-phone="rhythm-today"><div class="phone-screen moment-screen moment-today"><div class="today-phone-page"><div class="today-phone-body">
+        <div class="today-phone-date" data-copy="mobileDate">dimanche 15 novembre</div>
+        <strong class="today-phone-title" data-copy="today">Aujourd’hui</strong>
+        <div class="today-search-tools"><span><svg class="icon" aria-hidden="true"><use href="#i-sidebar"/></svg><span data-copy="mobileSources">Sources</span></span><div class="today-phone-search"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span data-copy="mobileSearch">Articles et sources</span></div></div>
+        <div class="today-phone-topics"><span class="selected"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg><span data-copy="mobileHeadlines">À la une</span></span><span><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span data-copy="nature">Nature</span></span><span><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><span data-copy="culture">Culture</span></span></div>
+        <div class="edition-lead">
+         <img src="assets/storybook/discovery.webp" width="1600" height="894" alt="" loading="lazy">
+         <div class="edition-text"><small data-copy="mobileHeadlines">À la une</small><strong data-copy="listStoryTitle">Les montagnes ont encore tant à nous apprendre.</strong><time datetime="PT12M"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> 12 min</time><p data-copy="mobileTodayExcerpt">Une promenade, quelques détours et de nouvelles façons de regarder.</p><div class="edition-byline"><span>Carnet de curiosités</span><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><b>···</b></div></div>
+        </div>
+        <div class="edition-stories"><div><div class="editorial-art forest"></div><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><small>Carnet de curiosités</small></div></div>
+       </div></div><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-tabs"><span class=""><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span class="active"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></span></div><div class="phone-home-indicator"></div></div></div>
+     </div>
+     <div class="rhythm-panel" id="rhythm-panel-summary" role="tabpanel" aria-labelledby="rhythm-tab-summary" aria-describedby="rhythm-description-summary" tabindex="0" hidden>
+      <div class="phone-shell" aria-hidden="true" data-phone="rhythm-summary"><div class="phone-screen moment-screen moment-summary"><img class="moment-backdrop" src="assets/storybook/reading.webp" width="1600" height="1074" alt="" loading="lazy"><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-toolbar"><span class="flux-wordmark" aria-hidden="true"></span><div><svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg><span>1 / 12</span><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg></div></div><div class="summary-phone-sheet"><div class="sheet-handle"></div>
+        <div class="summary-phone-heading"><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg><div><strong data-copy="mobileEssential">L’essentiel</strong><span>Apple Intelligence</span></div><span class="sheet-speaker"><svg class="icon" aria-hidden="true"><use href="#i-speaker"/></svg></span><span class="sheet-close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span></div>
+        <div class="summary-phone-text"><p class="summary-phone-source">Carnet de curiosités</p><p data-copy="mobileSummary1">Les paysages se découvrent dans les détails : le chemin de l’eau, les couleurs de la roche, les traces du vent.</p><p data-copy="mobileSummary2">L’article invite à ralentir pour mieux observer. Quelques minutes à regarder et à écouter peuvent changer notre perception d’un lieu.</p></div>
+       </div><div class="phone-home-indicator"></div></div></div>
+     </div>
+     <div class="rhythm-panel" id="rhythm-panel-audio" role="tabpanel" aria-labelledby="rhythm-tab-audio" aria-describedby="rhythm-description-audio" tabindex="0" hidden>
+      <div class="phone-shell" aria-hidden="true" data-phone="rhythm-audio"><div class="phone-screen moment-screen moment-audio"><img class="moment-backdrop" src="assets/storybook/reading.webp" width="1600" height="1074" alt="" loading="lazy"><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-toolbar"><span class="flux-wordmark" aria-hidden="true"></span><div><svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg><span>1 / 12</span><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg></div></div><div class="brief-phone-sheet"><img class="brief-phone-art" src="assets/storybook/lake.webp" width="1600" height="894" alt="" loading="lazy"><div class="sheet-handle"></div>
+        <span class="sheet-close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span>
+        <div class="brief-phone-content"><p class="brief-phone-source">Carnet de curiosités</p><strong data-copy="mobileAudioStory">Ce que le silence des paysages nous apprend.</strong></div>
+        <div class="brief-transport"><div class="brief-phone-controls"><svg class="icon" aria-hidden="true"><use href="#i-previous"/></svg><span><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></span><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></div><p class="brief-phone-state" data-copy="audioPlaying">Lecture en cours</p></div>
+       </div><div class="phone-home-indicator"></div></div></div>
+     </div>
+    </div>
+    <figcaption><span class="rhythm-caption" data-copy="momentTodayCaption">Votre curiosité commence ici.</span><small data-copy="mobilePreviewNote">Aperçu iPhone · contenu illustré</small></figcaption>
+   </figure>
+  </div>
+  <div class="rhythm-journey" id="voyage" aria-hidden="true">
+   <img src="assets/storybook/train-listening.webp" width="2172" height="724" alt="" loading="lazy" decoding="async">
+  </div>
+ </section>
+ <section class="intelligence paper-section" id="intelligence" aria-labelledby="intelligence-title">
+  <div class="intelligence-story">
+   <img class="intelligence-art" src="assets/storybook/local-intelligence.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+   <div class="wrap intelligence-heading">
+    <p class="chapter" data-copy="chapterAI">03 · L’INTELLIGENCE LOCALE</p>
+    <h2 id="intelligence-title"><span data-copy="intelligenceTitle">L’intelligence,</span><em data-copy="intelligenceAccent">tout près de vous.</em></h2>
+    <p class="intelligence-intro" data-copy="intelligenceIntro">Sur Mac, iPad et iPhone, l’intelligence de votre appareil vous aide à faire le tri et à retrouver l’essentiel.</p>
+   </div>
+  </div>
+  <div class="wrap intelligence-details">
+   <div class="intelligence-features">
+    <article><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><h3 data-copy="intelligenceSortTitle">Tout trouve sa place.</h3><p data-copy="intelligenceSortText">Apple Intelligence regroupe les articles par sujet pour vous aider à explorer.</p></article>
+    <article><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg><h3 data-copy="intelligenceSummaryTitle">Les idées se précisent.</h3><p data-copy="intelligenceSummaryText">Un article ou votre journée : les résumés sont générés directement sur votre appareil.</p></article>
+    <article><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg><h3 data-copy="intelligenceVoiceTitle">Les mots prennent voix.</h3><p data-copy="intelligenceVoiceText">Les voix Apple lisent vos articles et l’essentiel du jour, à votre rythme.</p></article>
+    <article><svg class="icon" aria-hidden="true"><use href="#i-frame"/></svg><h3 data-copy="intelligenceFrameTitle">Le sujet reste en vue.</h3><p data-copy="intelligenceFrameText">Sur iPhone, Vision repère les visages et les sujets pour ajuster le cadrage.</p></article>
+   </div>
+   <p class="intelligence-note" data-copy="intelligenceNote">Apple Intelligence nécessite un appareil compatible. Les voix OpenAI sont proposées en option.</p>
+  </div>
+ </section>
+ <section class="devices" id="appareils" aria-labelledby="devices-title">
+  <div class="wrap">
+   <div class="center-heading"><p class="chapter" data-copy="chapter4">04 · TOUJOURS AVEC VOUS</p><h2 id="devices-title"><span data-copy="devicesTitle1">La même curiosité.</span><em data-copy="devicesTitle2">Tous vos écrans.</em></h2><p class="lead" data-copy="devicesIntro">Du creux de la main au grand écran, retrouvez votre bibliothèque avec iCloud.</p></div>
+   <div class="device-tabs" role="tablist" aria-label="Choisir un appareil">
+    <button type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="false" tabindex="-1" data-device="iphone">iPhone</button>
+    <button type="button" role="tab" id="tab-ipad" aria-controls="panel-ipad" aria-selected="false" tabindex="-1" data-device="ipad">iPad</button>
+    <button type="button" role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="true" data-device="mac">Mac</button>
+   </div>
+   <div class="device-stage">
+    <div class="device-panel" id="panel-mac" role="tabpanel" aria-labelledby="tab-mac" tabindex="0">
+     <div class="device-frame mac-frame"><div class="app-window mac-window" aria-hidden="true" data-wall="mac"><div class="app-sidebar"><div class="window-dots"><i></i><i></i><i></i></div><div class="app-brand"><span class="flux-wordmark" aria-hidden="true"></span> <div><svg class="icon " aria-hidden="true"><use href="#i-sidebar"/></svg><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg></div></div><div class="sidebar-main"><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-sparkles"/></svg><span data-copy="today">Aujourd’hui</span></div><div class="sidebar-row current"><svg class="icon " aria-hidden="true"><use href="#i-grid"/></svg><span data-copy="wall">Mur de flux</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="saved">À lire plus tard</span><small>4</small></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg><span data-copy="podcasts">Podcasts</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-note"/></svg><span data-copy="notes">Notes</span></div></div><div class="sidebar-label" data-copy="folders">Dossiers</div><div class="sidebar-row folder-row" data-folder="nature"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="nature">Nature</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="design"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="design">Design</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="culture"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="culture">Culture</span><i class="unread-dot"></i></div><div class="sidebar-label" data-copy="mySources">Mes sources</div><div class="sidebar-row"><span class="publisher-dot coral"></span>Le Goût du monde</div><div class="sidebar-row"><span class="publisher-dot teal"></span>Carnet de curiosités</div><div class="sidebar-row"><span class="publisher-dot ochre"></span>Les Petites Échappées</div><div class="sidebar-foot"><svg class="icon " aria-hidden="true"><use href="#i-headphones"/></svg><span data-copy="readYourWay">Un moment pour soi</span></div></div><div class="app-main"><div class="app-feature"><img src="assets/storybook/lake.webp" alt="" width="1600" height="893" loading="lazy" data-story-image><div class="app-top-tools"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg></span><span data-copy="markRead">Tout marquer comme lu</span></div><div class="app-story"><div><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><span data-story-source data-copy="demoSource">Carnet de curiosités · 5 min de lecture</span></div><strong data-story-title data-copy="storyMac">Le monde a encore de quoi vous étonner.</strong><p data-story-description data-copy="demoSummary">Il suffit parfois de ralentir un peu pour voir le monde autrement.</p></div></div><div class="app-cards"><div class="app-card"><div class="editorial-art mountain"></div><div class="app-card-caption"><strong data-copy="cardMountains">Les montagnes ont encore tant à nous apprendre</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art forest"></div><div class="app-card-caption"><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div><div class="app-card"><div class="editorial-art studio"></div><div class="app-card-caption"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art coast"></div><div class="app-card-caption"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div></div></div></div></div>
+     <div class="device-caption"><h3 data-copy="macTitle">Sur Mac, voyez plus grand.</h3><p data-copy="macText">Votre bibliothèque, vos dossiers et vos notes, avec tout le confort du bureau.</p></div>
+    </div>
+    <div class="device-panel" id="panel-ipad" role="tabpanel" aria-labelledby="tab-ipad" tabindex="0" hidden>
+     <div class="device-frame ipad-frame"><div class="app-window ipad-window" aria-hidden="true" data-wall="ipad"><div class="app-sidebar"><div class="ipad-status">9:41 <span class="flux-wordmark" aria-hidden="true"></span></div><div class="ipad-toolbar"><div><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></div><svg class="icon" aria-hidden="true"><use href="#i-sidebar"/></svg></div><div class="sidebar-main"><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-sparkles"/></svg><span data-copy="today">Aujourd’hui</span></div><div class="sidebar-row current"><svg class="icon " aria-hidden="true"><use href="#i-grid"/></svg><span data-copy="wall">Mur de flux</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="saved">À lire plus tard</span><small>4</small></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg><span data-copy="podcasts">Podcasts</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-note"/></svg><span data-copy="notes">Notes</span></div></div><div class="sidebar-label" data-copy="folders">Dossiers</div><div class="sidebar-row folder-row" data-folder="nature"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="nature">Nature</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="design"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="design">Design</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="culture"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="culture">Culture</span><i class="unread-dot"></i></div><div class="sidebar-label" data-copy="mySources">Mes sources</div><div class="sidebar-row"><span class="publisher-dot coral"></span>Le Goût du monde</div><div class="sidebar-row"><span class="publisher-dot teal"></span>Carnet de curiosités</div><div class="sidebar-row"><span class="publisher-dot ochre"></span>Les Petites Échappées</div><div class="sidebar-foot"><svg class="icon " aria-hidden="true"><use href="#i-headphones"/></svg><span data-copy="readYourWay">Un moment pour soi</span></div></div><div class="app-main"><div class="ipad-main-status"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></div><div class="app-feature"><img src="assets/storybook/journey.webp" alt="" width="1600" height="893" loading="lazy" data-story-image><div class="app-top-tools"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg></span><span data-copy="markRead">Tout marquer comme lu</span></div><div class="app-story"><div><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><span data-story-source data-copy="demoSource">Carnet de curiosités · 5 min de lecture</span></div><strong data-story-title data-copy="storyIpad">Laissez votre curiosité vous emmener.</strong><p data-story-description data-copy="demoSummary">Il suffit parfois de ralentir un peu pour voir le monde autrement.</p></div></div><div class="app-cards"><div class="app-card"><div class="editorial-art mountain"></div><div class="app-card-caption"><strong data-copy="cardMountains">Les montagnes ont encore tant à nous apprendre</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art forest"></div><div class="app-card-caption"><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div><div class="app-card"><div class="editorial-art studio"></div><div class="app-card-caption"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art coast"></div><div class="app-card-caption"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div></div></div></div></div>
+     <div class="device-caption"><h3 data-copy="ipadTitle">Sur iPad, prenez le temps.</h3><p data-copy="ipadText">Un grand mur d’images et une lecture immersive, en portrait comme en paysage.</p></div>
+    </div>
+    <div class="device-panel" id="panel-iphone" role="tabpanel" aria-labelledby="tab-iphone" tabindex="0" hidden>
+     <div class="iphone-trio" tabindex="0" role="group" aria-describedby="iphone-gallery-hint">
+      <figure class="iphone-example iphone-example-cards">
+       <div class="device-frame iphone-frame"><div class="phone-shell" aria-hidden="true" data-phone="devices-cards"><div class="phone-screen phone-screen-cards"><img class="phone-wall-skin" src="assets/storybook/wall-fur.jpg" width="1024" height="1536" alt="" loading="lazy"><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-toolbar showcase-toolbar"><span class="phone-ai"><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg></span><div><svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg><span>1 / 12</span></div></div><div class="phone-inset-card"><img class="phone-card-art" src="assets/storybook/reading.webp" width="1600" height="1074" alt="" loading="lazy"><div class="phone-story"><p><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span data-copy="phoneSource">Carnet de curiosités · 5 min</span></p><strong data-copy="phoneCardsTitle">De nouvelles idées, au fil des pages.</strong></div></div><div class="phone-tabs"><span class="active"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></span></div><div class="phone-home-indicator"></div></div></div></div>
+       <figcaption data-copy="iphoneCardsCaption">Mode Cards · Fourrure</figcaption>
+      </figure>
+      <figure class="iphone-example iphone-example-classic">
+       <div class="device-frame iphone-frame"><div class="phone-shell" aria-hidden="true" data-phone="devices-classic"><div class="phone-screen phone-screen-classic"><img class="phone-art" src="assets/storybook/journey.webp" width="1600" height="894" alt="" loading="lazy"><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-toolbar showcase-toolbar"><span class="phone-ai"><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg></span><div><svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg><span>2 / 12</span></div></div><div class="phone-story"><p><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span data-copy="phoneSource">Carnet de curiosités · 5 min</span></p><strong data-copy="phoneTitle">Prendre le temps de regarder autrement.</strong></div><div class="phone-tabs"><span class="active"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></span></div><div class="phone-home-indicator"></div></div></div></div>
+       <figcaption data-copy="iphoneClassicCaption">Lecture plein écran</figcaption>
+      </figure>
+      <figure class="iphone-example iphone-example-hot">
+       <div class="device-frame iphone-frame"><div class="phone-shell" aria-hidden="true" data-phone="devices-hot"><div class="phone-screen phone-screen-hot"><img class="phone-art" src="assets/storybook/lake.webp" width="1600" height="894" alt="" loading="lazy"><div class="phone-status"><span>9:41</span><div class="phone-island"></div><span><svg class="icon" aria-hidden="true"><use href="#i-signal"/></svg><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></span></div><div class="phone-toolbar showcase-toolbar"><span class="phone-ai"><svg class="icon" aria-hidden="true"><use href="#i-intelligence"/></svg></span><div><svg class="icon" aria-hidden="true"><use href="#i-chevron-up"/></svg><span>3 / 12</span></div></div><div class="phone-story"><div class="phone-hot-label"><i></i><span>Hot topic</span></div><p><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span data-copy="phoneSource">Carnet de curiosités · 5 min</span></p><strong data-copy="phoneHotTitle">Ce que l’eau nous raconte.</strong></div><div class="phone-tabs"><span class="active"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class=""><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></span></div><div class="phone-home-indicator"></div></div></div></div>
+       <figcaption data-copy="iphoneHotCaption">Hot topics · L’essentiel se distingue</figcaption>
+      </figure>
+     </div>
+     <p class="iphone-gallery-hint" id="iphone-gallery-hint" data-copy="iphoneGalleryHint">Trois vues du mur de flux. Faites défiler pour les découvrir.</p>
+     <div class="device-caption"><h3 data-copy="iphoneTitle">Sur iPhone, suivez vos envies.</h3><p data-copy="iphoneText">Vos articles, le résumé du jour et vos podcasts, même le temps d’une petite pause.</p></div>
+    </div>
+   </div>
+   <div class="continuity"><div><svg class="icon " aria-hidden="true"><use href="#i-cloud"/></svg><span data-copy="cloud">Synchronisation iCloud</span></div><div><svg class="icon " aria-hidden="true"><use href="#i-import"/></svg><span data-copy="opml">Import et export OPML</span></div><div><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg><span data-copy="noAccount">Sans compte Flux</span></div></div>
+   <p class="sync-note" data-copy="syncNote">La synchronisation s’active dans les réglages, avec votre compte iCloud.</p>
+  </div>
+ </section>
+ <section class="interoperability paper-section" id="interoperabilite" aria-labelledby="interop-title">
+  <div class="wrap interop-top">
+   <div class="interop-copy"><p class="eyebrow" data-copy="interopEyebrow">D’UN LECTEUR À L’AUTRE</p><h2 id="interop-title"><span data-copy="interopTitle">Vos découvertes.</span><em data-copy="interopTitleEnd">Partout avec vous.</em></h2><p data-copy="interopIntro">Vous avez déjà vos habitudes ? Emportez vos sources et vos dossiers dans Flux. Et gardez la liberté de repartir avec.</p></div>
+   <div class="reader-network">
+    <div class="reader-apps"><a class="reader-app" href="https://reederapp.com/help/" target="_blank" rel="noopener noreferrer"><img src="assets/readers/reeder.png" width="64" height="64" alt="" loading="lazy"><span>Reeder</span></a><a class="reader-app" href="https://netnewswire.com/" target="_blank" rel="noopener noreferrer"><img src="assets/readers/netnewswire.png" width="64" height="64" alt="" loading="lazy"><span>NetNewsWire</span></a><a class="reader-app" href="https://docs.feedly.com/article/52-how-can-i-export-my-sources-and-feeds-through-opml" target="_blank" rel="noopener noreferrer"><img src="assets/readers/feedly.png" width="64" height="64" alt="" loading="lazy"><span>Feedly</span></a><a class="reader-app" href="https://www.inoreader.com/help/pro/output-feeds/what-is-opml-used-for" target="_blank" rel="noopener noreferrer"><img src="assets/readers/inoreader.png" width="64" height="64" alt="" loading="lazy"><span>Inoreader</span></a><a class="reader-app" href="https://www.newsblur.com/faq" target="_blank" rel="noopener noreferrer"><img src="assets/readers/newsblur.png" width="64" height="64" alt="" loading="lazy"><span>NewsBlur</span></a></div>
+    <svg class="reader-paths" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M60 0 C60 85 300 20 300 116"/><path d="M180 0 C180 65 300 30 300 116"/><path d="M300 0 V116"/><path d="M420 0 C420 65 300 30 300 116"/><path d="M540 0 C540 85 300 20 300 116"/></g></svg>
+    <div class="transfer-label"><span aria-hidden="true">↑↓</span> <span data-copy="interopExchange">Import · Export OPML</span></div>
+    <img class="interop-flux" src="assets/flux-storybook-icon.png" width="90" height="90" alt="Flux" loading="lazy">
+   </div>
+  </div>
+  <div class="interop-landscape"><img src="assets/storybook/interop-journey.webp" width="1536" height="1024" alt="" loading="lazy"></div>
+  <div class="wrap interop-formats">
+   <div><span class="format-label">OPML</span><h3 data-copy="interopOpmlTitle">Vos sources passent le pont.</h3><p data-copy="interopOpmlText">Importez ou exportez vos abonnements et vos dossiers avec Reeder, NetNewsWire, Feedly, Inoreader, NewsBlur et les lecteurs compatibles OPML.</p></div>
+   <div><span class="format-label">JSON FLUX</span><h3 data-copy="interopJsonTitle">Vos réglages font le voyage.</h3><p data-copy="interopJsonText">Sauvegardez vos sources, vos dossiers et vos réglages au format JSON de Flux, puis retrouvez cette configuration dans Flux.</p></div>
+   <p class="interop-note" data-copy="interopNote">L’OPML ne transfère pas les articles favoris ni leur état de lecture. Le JSON de Flux n’est pas un format d’échange universel. Les applications citées sont indépendantes de Flux.</p>
+  </div>
+ </section>
+ <section class="wallpapers paper-section" id="fonds-ecran" aria-labelledby="wallpapers-title"><div class="wrap"><div class="wallpapers-heading"><div><p class="eyebrow" data-copy="wpEyebrow">À EMPORTER AVEC VOUS</p><h2 id="wallpapers-title"><span data-copy="wpTitle">Un peu de Flux.</span><em data-copy="wpTitleEnd">Même sur votre bureau.</em></h2></div><p data-copy="wpIntro">Quatre échappées dans la nature, avec nos deux compagnons. Des fonds d’écran à télécharger librement, pour prolonger la balade.</p></div><div class="wallpapers-grid"><figure class="wallpaper-card"><a class="wallpaper-preview" href="assets/wallpapers/flux-dawn-upscaled.jpg" download="Flux-dawn-6316x3552.jpg" aria-labelledby="wallpaper-dawn-title wallpaper-dawn-download"><img src="assets/wallpapers/flux-dawn-preview-v2.webp" width="960" height="540" alt="" loading="lazy" decoding="async"><span class="wallpaper-resolution">6 316 × 3 552 · JPEG</span></a><figcaption><div><span class="wallpaper-number">01</span><h3 id="wallpaper-dawn-title" data-copy="wpdawnTitle">L’heure bleue</h3></div><a class="wallpaper-download" href="assets/wallpapers/flux-dawn-upscaled.jpg" download="Flux-dawn-6316x3552.jpg" aria-labelledby="wallpaper-dawn-download wallpaper-dawn-title"><span id="wallpaper-dawn-download" data-copy="wpDownload">Télécharger</span><svg class="icon" aria-hidden="true"><use href="#i-import"/></svg></a></figcaption></figure><figure class="wallpaper-card"><a class="wallpaper-preview" href="assets/wallpapers/flux-forest-upscaled.jpg" download="Flux-forest-4872x2728.jpg" aria-labelledby="wallpaper-forest-title wallpaper-forest-download"><img src="assets/wallpapers/flux-forest-preview-v2.webp" width="960" height="538" alt="" loading="lazy" decoding="async"><span class="wallpaper-resolution">4 872 × 2 728 · JPEG</span></a><figcaption><div><span class="wallpaper-number">02</span><h3 id="wallpaper-forest-title" data-copy="wpforestTitle">Le sentier doré</h3></div><a class="wallpaper-download" href="assets/wallpapers/flux-forest-upscaled.jpg" download="Flux-forest-4872x2728.jpg" aria-labelledby="wallpaper-forest-download wallpaper-forest-title"><span id="wallpaper-forest-download" data-copy="wpDownload">Télécharger</span><svg class="icon" aria-hidden="true"><use href="#i-import"/></svg></a></figcaption></figure><figure class="wallpaper-card"><a class="wallpaper-preview" href="assets/wallpapers/flux-meadow-upscaled.jpg" download="Flux-meadow-6476x3632.jpg" aria-labelledby="wallpaper-meadow-title wallpaper-meadow-download"><img src="assets/wallpapers/flux-meadow-preview-v2.webp" width="960" height="538" alt="" loading="lazy" decoding="async"><span class="wallpaper-resolution">6 476 × 3 632 · JPEG</span></a><figcaption><div><span class="wallpaper-number">03</span><h3 id="wallpaper-meadow-title" data-copy="wpmeadowTitle">L’air des cimes</h3></div><a class="wallpaper-download" href="assets/wallpapers/flux-meadow-upscaled.jpg" download="Flux-meadow-6476x3632.jpg" aria-labelledby="wallpaper-meadow-download wallpaper-meadow-title"><span id="wallpaper-meadow-download" data-copy="wpDownload">Télécharger</span><svg class="icon" aria-hidden="true"><use href="#i-import"/></svg></a></figcaption></figure><figure class="wallpaper-card"><a class="wallpaper-preview" href="assets/wallpapers/flux-aurora-upscaled.jpg" download="Flux-aurora-4728x2652.jpg" aria-labelledby="wallpaper-aurora-title wallpaper-aurora-download"><img src="assets/wallpapers/flux-aurora-preview-v2.webp" width="960" height="538" alt="" loading="lazy" decoding="async"><span class="wallpaper-resolution">4 728 × 2 652 · JPEG</span></a><figcaption><div><span class="wallpaper-number">04</span><h3 id="wallpaper-aurora-title" data-copy="wpauroraTitle">Sous les aurores</h3></div><a class="wallpaper-download" href="assets/wallpapers/flux-aurora-upscaled.jpg" download="Flux-aurora-4728x2652.jpg" aria-labelledby="wallpaper-aurora-download wallpaper-aurora-title"><span id="wallpaper-aurora-download" data-copy="wpDownload">Télécharger</span><svg class="icon" aria-hidden="true"><use href="#i-import"/></svg></a></figcaption></figure></div><p class="wallpapers-note" data-copy="wpNote">4 fonds d’écran · JPEG haute résolution · Sans inscription</p></div></section>
+ <section class="faq paper-section" id="questions" aria-labelledby="faq-title">
+  <div class="wrap faq-grid"><div><h2 id="faq-title" data-copy="faqTitle">Avant de partir…</h2><p data-copy="faqIntro">Une question, une idée, un petit souci ?</p><a class="text-link" href="support.html"><span data-copy="supportLink">Contactez le support</span><svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+   <div class="questions">
+    <details><summary><span data-copy="q1">Faut-il connaître les flux RSS ?</span><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a1">Non. Ajoutez l’adresse d’un site : Flux recherche son flux lorsqu’il en propose un. Vous pouvez aussi ajouter directement un flux RSS ou Atom, une chaîne YouTube ou un podcast.</p></details>
+    <details><summary><span data-copy="q2">Puis-je retrouver mes sources ?</span><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a2">Oui. Importez un fichier OPML pour récupérer vos abonnements, puis organisez-les dans vos dossiers. Avec la synchronisation iCloud activée, retrouvez votre bibliothèque sur vos appareils connectés au même compte.</p></details>
+    <details><summary><span data-copy="q3">L’intelligence artificielle est-elle obligatoire ?</span><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a3">Non. Le suivi de vos sources, la lecture et les podcasts fonctionnent sans activer l’IA. Le classement et les résumés utilisent Apple Intelligence sur les appareils compatibles. La lecture audio peut utiliser les voix Apple ou, en option, OpenAI.</p></details>
+    <details><summary><span data-copy="q4">Les articles sont-ils toujours complets ?</span><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg></summary><p data-copy="a4">Flux affiche le contenu que chaque source met à disposition. Lorsqu’un éditeur ne partage qu’un extrait, ouvrez l’article sur son site pour poursuivre la lecture.</p></details>
+   </div>
+  </div>
+ </section>
+ <section class="closing" aria-labelledby="closing-title">
+  <img class="closing-art" src="assets/storybook/closing-art.webp" width="1672" height="941" alt="" loading="lazy">
+  <div class="closing-copy"><h2 id="closing-title"><span data-copy="closingTitle1">Gardez une place</span><em data-copy="closingTitle2">pour la curiosité.</em></h2><p data-copy="closingText">Votre prochaine découverte vous attend.</p><a class="button button-light" href="https://apps.apple.com/app/id6752223666"><svg class="apple-icon" viewBox="0 0 24 26" aria-hidden="true"><path fill="currentColor" d="M18.9 13.7c0-3 2.5-4.4 2.6-4.5-1.4-2-3.6-2.3-4.3-2.3-1.9-.2-3.7 1.1-4.7 1.1-1 0-2.5-1.1-4.1-1-2.1 0-4 1.2-5.1 3-2.2 3.8-.6 9.3 1.5 12.4 1 1.5 2.3 3.1 3.9 3 1.6-.1 2.2-1 4.1-1s2.5 1 4.2 1c1.7 0 2.8-1.5 3.8-3 1.2-1.7 1.7-3.4 1.7-3.5-.1 0-3.6-1.3-3.6-5.2ZM15.7 4.9c.9-1.1 1.6-2.6 1.4-4.1-1.3.1-2.9.9-3.8 2-.8.9-1.6 2.4-1.4 3.9 1.5.1 2.9-.8 3.8-1.8Z"/></svg><span data-copy="downloadFlux">Télécharger Flux</span></a><p class="availability" data-copy="availability">Sur iPhone, iPad et Mac</p></div>
+ </section>
+</main>
+<footer class="site-footer"><div class="wrap"><a class="wordmark" href="#top" aria-label="Flux, accueil"><img class="wordmark-icon" src="assets/flux-storybook-icon.png" width="44" height="44" alt=""><span class="flux-wordmark" aria-hidden="true"></span></a><div><a href="support.html" data-copy="support">Support</a><a href="privacy-policy.html" data-copy="privacy">Confidentialité</a></div><p>© 2026 Adrien Donot</p></div></footer>
 </body>
 </html>
