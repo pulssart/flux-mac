@@ -2,6 +2,29 @@
   'use strict';
 
   const english = {
+    trendsNav: 'Trends',
+    trendsDeviceLink: 'Explore reading trends on Mac',
+    trendsEyebrow: 'TRENDS ON MAC',
+    trendsTitle: 'Your reading,',
+    trendsTitleEnd: 'over time.',
+    trendsIntro: 'See which sources you read most and how the tone of the headlines changes from one week to the next.',
+    trendsDemoLabel: 'Interactive preview of Flux for Mac · Sample data',
+    trendsDailyReading: 'Articles opened per day',
+    trendsStaticPeriod: 'November 11 to December 10, 2026',
+    trendsStaticOverview: '129 articles opened across 19 reading days and 8 sources. Flux analyzed 337 headlines over this period.',
+    trendsPeriod: 'Period',
+    trends7: '7d', trends30: '30d', trends90: '90d',
+    trendsOpens: 'Articles opened',
+    trendsDays: 'Reading days',
+    trendsHeadlines: 'Headlines analyzed',
+    trendsSources: 'Source journal',
+    trendsSelectSource: 'Source to compare',
+    trendsSourceShare: 'Share of your reading in each period',
+    trendsTone: 'The mood of the news',
+    trendsToneDescription: 'Daily breakdown of a sample of headlines from your feeds. Days without an analysis are left blank.',
+    trendsCalendar: 'Your reading rhythm',
+    trendsCalendarDescription: '52 weeks of reading. Each article counts once per day across all your devices.',
+
     wpEyebrow: "TAKE A LITTLE WITH YOU",
     wpTitle: "A little bit of Flux.",
     wpTitleEnd: "Right on your desktop.",
@@ -158,6 +181,9 @@
   const sidebarSource = document.querySelector('[data-wall="sources"] .app-sidebar');
   document.querySelectorAll('[data-preview-sidebar]').forEach(slot => {
     const sidebar = sidebarSource.cloneNode(true);
+    const extraRows = slot.querySelector('template');
+    if (extraRows) sidebar.querySelector('.sidebar-main .sidebar-row:last-child').before(extraRows.content.cloneNode(true));
+    if (slot.getAttribute('aria-hidden') === 'true') sidebar.setAttribute('aria-hidden', 'true');
     sidebar.querySelectorAll('.sidebar-main .sidebar-row').forEach(row => {
       row.classList.toggle('current', row.querySelector('[data-copy]')?.dataset.copy === slot.dataset.previewSidebar);
     });

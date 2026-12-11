@@ -16,7 +16,7 @@
 <link rel="preload" href="assets/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/storybook/hero-art.webp" as="image">
-<link rel="stylesheet" href="landing.css?v=20261117-wordmark-04"><link rel="stylesheet" href="discovery.css?v=20261124"><link rel="stylesheet" href="rhythm.css?v=20261124"><link rel="stylesheet" href="intelligence.css"><link rel="stylesheet" href="iphone-showcase.css?v=20261115-trio"><script src="landing.js?v=20261124" defer></script>
+<link rel="stylesheet" href="landing.css?v=20261117-wordmark-04"><link rel="stylesheet" href="discovery.css?v=20261124"><link rel="stylesheet" href="rhythm.css?v=20261124"><link rel="stylesheet" href="intelligence.css"><link rel="stylesheet" href="iphone-showcase.css?v=20261115-trio"><link rel="stylesheet" href="trends.css?v=20261211"><script src="landing.js?v=20261211-trends" defer></script><script src="trends.js?v=20261211" defer></script>
 <link rel="stylesheet" href="brand.css?v=20261117-wordmark-bounce">
 </head>
 <body>
@@ -55,6 +55,8 @@
 <symbol id="i-previous" viewBox="0 0 24 24"><path d="M5 5v14m14-14L7 12l12 7Z" fill="currentColor" stroke-width="2.5"/></symbol>
 <symbol id="i-next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l12 7-12 7Z" fill="currentColor" stroke-width="2.5"/></symbol>
 <symbol id="i-frame" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+
+<symbol id="i-trends" viewBox="0 0 24 24"><path d="M3 4v16h18M5 15l4-5 4 2 6-7"/><circle cx="19" cy="5" r="1.25"/></symbol>
 </defs></svg>
 <a class="skip-link" href="#content" data-copy="skip">Aller au contenu</a>
 <header class="site-header">
@@ -76,6 +78,7 @@
   <a href="#rythme" data-copy="navRhythm">À votre rythme</a>
   <a href="#intelligence" data-copy="navIntelligence">IA locale</a>
   <a href="#appareils" data-copy="navDevices">Vos appareils</a>
+  <a href="#tendances" data-copy="trendsNav">Tendances</a>
  </nav>
  <div class="header-actions"><div class="languages" role="group" aria-label="Langue"><button type="button" data-lang="fr" aria-pressed="true" aria-label="Français">FR</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button></div><a class="button header-download" href="https://apps.apple.com/app/id6752223666" data-copy="download">Télécharger</a></div>
 </header>
@@ -255,7 +258,7 @@
    <div class="device-stage">
     <div class="device-panel" id="panel-mac" role="tabpanel" aria-labelledby="tab-mac" tabindex="0">
      <div class="device-frame mac-frame"><div class="app-window mac-window" aria-hidden="true" data-wall="mac"><div class="app-sidebar"><div class="window-dots"><i></i><i></i><i></i></div><div class="app-brand"><span class="flux-wordmark" aria-hidden="true"></span> <div><svg class="icon " aria-hidden="true"><use href="#i-sidebar"/></svg><svg class="icon " aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg></div></div><div class="sidebar-main"><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-sparkles"/></svg><span data-copy="today">Aujourd’hui</span></div><div class="sidebar-row current"><svg class="icon " aria-hidden="true"><use href="#i-grid"/></svg><span data-copy="wall">Mur de flux</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="saved">À lire plus tard</span><small>4</small></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg><span data-copy="podcasts">Podcasts</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-note"/></svg><span data-copy="notes">Notes</span></div></div><div class="sidebar-label" data-copy="folders">Dossiers</div><div class="sidebar-row folder-row" data-folder="nature"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="nature">Nature</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="design"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="design">Design</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="culture"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="culture">Culture</span><i class="unread-dot"></i></div><div class="sidebar-label" data-copy="mySources">Mes sources</div><div class="sidebar-row"><span class="publisher-dot coral"></span>Le Goût du monde</div><div class="sidebar-row"><span class="publisher-dot teal"></span>Carnet de curiosités</div><div class="sidebar-row"><span class="publisher-dot ochre"></span>Les Petites Échappées</div><div class="sidebar-foot"><svg class="icon " aria-hidden="true"><use href="#i-headphones"/></svg><span data-copy="readYourWay">Un moment pour soi</span></div></div><div class="app-main"><div class="app-feature"><img src="assets/storybook/lake.webp" alt="" width="1600" height="893" loading="lazy" data-story-image><div class="app-top-tools"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg></span><span data-copy="markRead">Tout marquer comme lu</span></div><div class="app-story"><div><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><span data-story-source data-copy="demoSource">Carnet de curiosités · 5 min de lecture</span></div><strong data-story-title data-copy="storyMac">Le monde a encore de quoi vous étonner.</strong><p data-story-description data-copy="demoSummary">Il suffit parfois de ralentir un peu pour voir le monde autrement.</p></div></div><div class="app-cards"><div class="app-card"><div class="editorial-art mountain"></div><div class="app-card-caption"><strong data-copy="cardMountains">Les montagnes ont encore tant à nous apprendre</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art forest"></div><div class="app-card-caption"><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div><div class="app-card"><div class="editorial-art studio"></div><div class="app-card-caption"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art coast"></div><div class="app-card-caption"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div></div></div></div></div>
-     <div class="device-caption"><h3 data-copy="macTitle">Sur Mac, voyez plus grand.</h3><p data-copy="macText">Votre bibliothèque, vos dossiers et vos notes, avec tout le confort du bureau.</p></div>
+     <div class="device-caption"><h3 data-copy="macTitle">Sur Mac, voyez plus grand.</h3><div><p data-copy="macText">Votre bibliothèque, vos dossiers et vos notes, avec tout le confort du bureau.</p><a class="trends-device-link" href="#tendances"><span data-copy="trendsDeviceLink">Explorer les tendances sur Mac</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a></div></div>
     </div>
     <div class="device-panel" id="panel-ipad" role="tabpanel" aria-labelledby="tab-ipad" tabindex="0" hidden>
      <div class="device-frame ipad-frame"><div class="app-window ipad-window" aria-hidden="true" data-wall="ipad"><div class="app-sidebar"><div class="ipad-status">9:41 <span class="flux-wordmark" aria-hidden="true"></span></div><div class="ipad-toolbar"><div><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></div><svg class="icon" aria-hidden="true"><use href="#i-sidebar"/></svg></div><div class="sidebar-main"><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-sparkles"/></svg><span data-copy="today">Aujourd’hui</span></div><div class="sidebar-row current"><svg class="icon " aria-hidden="true"><use href="#i-grid"/></svg><span data-copy="wall">Mur de flux</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg><span data-copy="saved">À lire plus tard</span><small>4</small></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-mic"/></svg><span data-copy="podcasts">Podcasts</span></div><div class="sidebar-row "><svg class="icon " aria-hidden="true"><use href="#i-note"/></svg><span data-copy="notes">Notes</span></div></div><div class="sidebar-label" data-copy="folders">Dossiers</div><div class="sidebar-row folder-row" data-folder="nature"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="nature">Nature</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="design"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="design">Design</span><i class="unread-dot"></i></div><div class="sidebar-row folder-row" data-folder="culture"><svg class="icon " aria-hidden="true"><use href="#i-chevron"/></svg><svg class="icon " aria-hidden="true"><use href="#i-folder"/></svg><span data-copy="culture">Culture</span><i class="unread-dot"></i></div><div class="sidebar-label" data-copy="mySources">Mes sources</div><div class="sidebar-row"><span class="publisher-dot coral"></span>Le Goût du monde</div><div class="sidebar-row"><span class="publisher-dot teal"></span>Carnet de curiosités</div><div class="sidebar-row"><span class="publisher-dot ochre"></span>Les Petites Échappées</div><div class="sidebar-foot"><svg class="icon " aria-hidden="true"><use href="#i-headphones"/></svg><span data-copy="readYourWay">Un moment pour soi</span></div></div><div class="app-main"><div class="ipad-main-status"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg><svg class="icon" aria-hidden="true"><use href="#i-battery"/></svg></div><div class="app-feature"><img src="assets/storybook/journey.webp" alt="" width="1600" height="893" loading="lazy" data-story-image><div class="app-top-tools"><span><svg class="icon " aria-hidden="true"><use href="#i-clock"/></svg></span><span data-copy="markRead">Tout marquer comme lu</span></div><div class="app-story"><div><svg class="icon " aria-hidden="true"><use href="#i-globe"/></svg><span data-story-source data-copy="demoSource">Carnet de curiosités · 5 min de lecture</span></div><strong data-story-title data-copy="storyIpad">Laissez votre curiosité vous emmener.</strong><p data-story-description data-copy="demoSummary">Il suffit parfois de ralentir un peu pour voir le monde autrement.</p></div></div><div class="app-cards"><div class="app-card"><div class="editorial-art mountain"></div><div class="app-card-caption"><strong data-copy="cardMountains">Les montagnes ont encore tant à nous apprendre</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art forest"></div><div class="app-card-caption"><strong data-copy="cardForest">Ce que l’on découvre en prenant les chemins de traverse</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div><div class="app-card"><div class="editorial-art studio"></div><div class="app-card-caption"><strong data-copy="cardStudio">Dans l’atelier, les idées prennent des couleurs</strong><span><i class="publisher-dot teal"></i><span data-copy="demoPublisher1">Carnet de curiosités</span></span></div></div><div class="app-card"><div class="editorial-art coast"></div><div class="app-card-caption"><strong data-copy="cardCoast">L’art de se perdre, quelque part au bord de l’eau</strong><span><i class="publisher-dot coral"></i><span data-copy="demoPublisher2">Le Goût du monde</span></span></div></div></div></div></div></div>
@@ -282,6 +285,107 @@
    </div>
    <div class="continuity"><div><svg class="icon " aria-hidden="true"><use href="#i-cloud"/></svg><span data-copy="cloud">Synchronisation iCloud</span></div><div><svg class="icon " aria-hidden="true"><use href="#i-import"/></svg><span data-copy="opml">Import et export OPML</span></div><div><svg class="icon " aria-hidden="true"><use href="#i-shield"/></svg><span data-copy="noAccount">Sans compte Flux</span></div></div>
    <p class="sync-note" data-copy="syncNote">La synchronisation s’active dans les réglages, avec votre compte iCloud.</p>
+  </div>
+ </section>
+ <section id="tendances" class="trends-section paper-section" aria-labelledby="trends-title">
+  <div class="wrap trends-intro">
+   <div>
+    <p class="chapter" data-copy="trendsEyebrow">TENDANCES SUR MAC</p>
+    <h2 id="trends-title"><span data-copy="trendsTitle">Vos lectures,</span><em data-copy="trendsTitleEnd">au fil du temps.</em></h2>
+   </div>
+   <div class="trends-intro-note">
+    <img src="assets/storybook/trends-field-notebook.webp" width="660" height="440" alt="" loading="lazy" decoding="async">
+    <p class="section-intro" data-copy="trendsIntro">Retrouvez les sources que vous lisez le plus et observez comment le ton des titres évolue d’une semaine à l’autre.</p>
+   </div>
+  </div>
+  <div class="wrap trends-stage">
+   <figure>
+    <figcaption class="trends-demo-caption" id="trends-demo-label" data-copy="trendsDemoLabel">Aperçu interactif de Flux pour Mac · Données de démonstration</figcaption>
+    <div id="mac-trends-demo" class="app-window mac-window trends-demo-window" hidden role="group" aria-labelledby="trends-demo-label">
+     <div data-preview-sidebar="trendsNav" aria-hidden="true">
+      <template>
+       <div class="sidebar-row trends-sidebar-row"><svg class="icon" aria-hidden="true"><use href="#i-trends"/></svg><span data-copy="trendsNav">Tendances</span></div>
+      </template>
+     </div>
+     <div class="trends-mobile-bar" aria-hidden="true">
+      <div class="window-dots"><i></i><i></i><i></i></div><span class="flux-wordmark"></span><span data-copy="trendsNav">Tendances</span>
+     </div>
+     <div class="trends-dashboard app-main">
+      <div class="trends-cover" role="group" aria-labelledby="trends-cover-title">
+       <div class="trends-cover-art">
+        <picture class="trends-scene" aria-hidden="true">
+         <source media="(max-width: 700px)" srcset="assets/storybook/trends-lookout-mobile.webp" width="768" height="640">
+         <img src="assets/storybook/trends-lookout.webp" width="1774" height="887" loading="lazy" decoding="async" alt="">
+        </picture>
+      <div class="trends-toolbar">
+       <span class="trends-date-range" data-trends-out="range"></span>
+       <div class="trends-period">
+        <span id="trends-period-label" data-copy="trendsPeriod">Période</span>
+        <div class="trends-period-options" role="group" aria-labelledby="trends-period-label">
+         <button type="button" data-trends-period="7" aria-pressed="false" data-copy="trends7">7 j</button>
+         <button type="button" data-trends-period="30" aria-pressed="true" data-copy="trends30">30 j</button>
+         <button type="button" data-trends-period="90" aria-pressed="false" data-copy="trends90">90 j</button>
+        </div>
+       </div>
+      </div>
+       <div class="trends-cover-heading">
+        <div class="trends-primary-stat">
+         <h3 id="trends-cover-title" data-copy="trendsOpens">Articles ouverts</h3>
+         <strong data-trends-out="opens"></strong>
+        </div>
+        <dl class="trends-stats">
+         <div><dt data-copy="trendsDays">Jours de lecture</dt><dd data-trends-out="days"></dd></div>
+         <div><dt data-copy="trendsHeadlines">Titres analysés</dt><dd data-trends-out="headlines"></dd></div>
+        </dl>
+       </div>
+       </div>
+       <div class="trends-line-panel">
+        <p data-copy="trendsDailyReading">Articles ouverts par jour</p>
+        <div class="trends-line-chart" data-trends-out="line"></div>
+       </div>
+      </div>
+      <div class="trends-report">
+      <div class="trends-card trends-sources" role="group" aria-labelledby="trends-sources-title">
+       <h3 id="trends-sources-title" data-copy="trendsSources">Carnet des sources</h3>
+       <p class="trends-card-subtitle" data-trends-out="source-count"></p>
+       <div class="trends-sources-split">
+        <div class="trends-ranking" data-trends-out="ranking"></div>
+        <div class="trends-source-detail">
+         <div class="trends-source-controls">
+          <div class="trends-source-select">
+          <label class="trends-sr-only" for="trends-source-select" data-copy="trendsSelectSource">Source à comparer</label>
+          <select id="trends-source-select" data-trends-source></select>
+          <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+         </div>
+         <p class="trends-share-label" data-copy="trendsSourceShare">Part de vos lectures sur chaque période</p>
+         </div>
+         <div data-trends-out="source-comparison"></div>
+        </div>
+       </div>
+      </div>
+      <div class="trends-card trends-tone" role="group" aria-labelledby="trends-tone-title">
+       <h3 id="trends-tone-title" data-copy="trendsTone">Le ton de l’actualité</h3>
+       <p class="trends-card-subtitle" data-copy="trendsToneDescription">Répartition quotidienne d’un échantillon de titres de vos flux. Les jours sans analyse restent vides.</p>
+       <div class="trends-tone-chart" data-trends-out="tone"></div>
+       <div class="trends-legend" data-trends-out="legend"></div>
+      </div>
+      <div class="trends-card trends-rhythm-card" role="group" aria-labelledby="trends-calendar-title">
+       <div class="trends-calendar-heading">
+        <h3 id="trends-calendar-title" data-copy="trendsCalendar">Votre rythme de lecture</h3>
+        <span data-trends-out="calendar-range"></span>
+       </div>
+       <p class="trends-card-subtitle" data-copy="trendsCalendarDescription">52 semaines de lecture. Un article compte une fois par jour, tous appareils confondus.</p>
+       <div class="trends-calendar" data-trends-out="calendar"></div>
+      </div>
+      </div>
+      <span class="trends-sr-only" data-trends-out="announcement" role="status" aria-live="polite" aria-atomic="true"></span>
+     </div>
+    </div>
+    <div class="trends-static" data-trends-fallback>
+     <h3 data-copy="trendsStaticPeriod">Du 11 novembre au 10 décembre 2026</h3>
+     <p data-copy="trendsStaticOverview">129 articles ouverts sur 19 jours de lecture, parmi 8 sources. Flux a analysé 337 titres au cours de cette période.</p>
+    </div>
+   </figure>
   </div>
  </section>
  <section class="interoperability paper-section" id="interoperabilite" aria-labelledby="interop-title">
